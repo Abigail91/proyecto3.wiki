@@ -1,0 +1,44 @@
+### Instituto tecnológico de Costa Rica
+### Sede de Cartago
+
+
+***
+
+
+**Proyecto #3**
+ 
+ 
+ 
+
+ 
+**Profesor:**   
+                                                                           
+Isaac Ramírez Herrera                   	            
+
+
+**Estudiante - carnet:**
+
+Abigail Abarca Brenes - 2018117463
+
+Jose Ignacio Masis - 2018132727
+
+Keisy Chaves Cubero - 2017191433 
+
+Steven Badilla Soto - 2018183391
+
+
+
+    
+
+
+ 
+**Grupo:**
+
+2
+ 
+
+
+ 
+**Fecha de entrega:**
+
+Viernes 23 de noviembre de 2018
